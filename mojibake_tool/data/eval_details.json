@@ -1,0 +1,48 @@
+{
+ "summary": {
+  "total": 9000,
+  "correct": 8713,
+  "wrong": 0,
+  "abstain": 287,
+  "correct_rate": 0.9681111111111111,
+  "wrong_rate": 0.0,
+  "abstain_rate": 0.03188888888888889,
+  "by_path": {
+   "gbk|latin1": {
+    "correct": 3297,
+    "abstain": 26
+   },
+   "gbk|latin1;utf-8|gbk": {
+    "correct": 636,
+    "abstain": 30
+   },
+   "utf-8|gbk": {
+    "correct": 597,
+    "abstain": 200
+   },
+   "utf-8|gbk;utf-8|gbk": {
+    "correct": 7
+   },
+   "utf-8|latin1": {
+    "correct": 1245,
+    "abstain": 10
+   },
+   "（无-好的）": {
+    "correct": 2931,
+    "abstain": 21
+   }
+  },
+  "confusion": {
+   "clean -> clean": 2931,
+   "clean -> uncertain": 21,
+   "corrupted -> corrupted": 5056,
+   "corrupted -> uncertain": 67,
+   "lossy -> corrupted": 63,
+   "lossy -> lossy": 330,
+   "lossy -> uncertain": 197,
+   "mixed -> mixed": 333,
+   "mixed -> uncertain": 2
+  }
+ },
+ "wrong_cases": []
+}
